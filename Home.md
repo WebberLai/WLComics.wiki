@@ -7,8 +7,7 @@ Welcome to the WLComics wiki!
 主要功能有
 
 1.列出全部的漫畫
-![](https://www.dropbox.com/s/ypmqgbef9n05duj/List.PNG?dl=0)
-
+![](https://photos-6.dropbox.com/t/2/AAAoBFW8hgKJWx_lS7jg3lqgGOlnAZOc_atAphvsXWLtjg/12/21021199/png/32x32/1/_/1/2/List.PNG/EJG_4Q8YoO9yIAIoAg/9bENg8MPxF_npvtAG2lxgFrJ6sKUs2U7YBOKQRwPdxs?size=1600x1200&size_mode=3)
 
 2.搜尋漫畫
 3.把特定的漫畫加入或移除收藏

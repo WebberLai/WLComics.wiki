@@ -11,3 +11,4 @@ Welcome to the WLComics wiki!
 3.把特定的漫畫加入或移除收藏
 4.直接列出收藏的漫畫
 5.圖片快取
+![https://github.com/WebberLai/WLComics/blob/master/WLComics/Assets.xcassets/comic_place_holder.imageset/comic_place_holder%403x.png](https://github.com/WebberLai/WLComics/blob/master/WLComics/Assets.xcassets/comic_place_holder.imageset/comic_place_holder%403x.png)
